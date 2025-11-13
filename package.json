@@ -1,0 +1,22 @@
+{
+  "name": "api_libros",
+  "version": "1.0.0",
+  "main": "logica_api.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alfonsotrujillo97/api_libros.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/alfonsotrujillo97/api_libros/issues"
+  },
+  "homepage": "https://github.com/alfonsotrujillo97/api_libros#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
